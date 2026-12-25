@@ -1,0 +1,55 @@
+button{
+    background-color: rgb(95, 92, 92);
+    border-radius: 13px;
+    border: solid black 3px;
+    padding: 10px;
+    
+}
+
+
+.light{
+    background-color: white;
+    
+   
+}
+
+body{
+    transition: 0.9s ease;
+}
+
+
+.dark{
+    background-color: black;
+
+}
+
+
+.lightBtn{
+     background-color: rgb(95, 92, 92);
+    border-radius: 13px;
+    border: solid black 3px;
+    padding: 10px;
+}
+
+
+.darkBtn{
+     background-color: rgb(95, 92, 92);
+    border-radius: 13px;
+    border: solid white 3px;
+    padding: 10px;
+}
+
+
+button:active{
+    opacity: 0.5;
+}
+
+
+
+
+
+
+
+
+
+
