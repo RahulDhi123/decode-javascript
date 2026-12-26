@@ -56,6 +56,50 @@ You don't get the result immediately. You get a promise that the result will be 
 
 That's exactly how Promises work in JavaScript.
 
+A JAVASCRIPT PROMISE CAN BE
+.PENDING
+.RESOLVED
+.REJECTED
 
+
+.then()  ,  .catch()
+
+promise.then((res)=>{})
+promise.catch((err)=>{})
+
+
+function getData(dataId){
+    return new Promise((resolve,reject)=>{
+      console.log("getting data..........")
+      setTimeout(()=>{
+        console.log(dataId)
+        resolve("success")
+      },3000)
+    })
+}
+
+getData("data 1").then(()=>{
+  getData("data 2").then(()=>{
+    getData("data 3").then((res)=>{
+      console.log(res)
+    })
+  })
+})
+
+
+
+
+
+
+
+
+
+
+
+
+
+ASYNC AWAIT:
+ASYNC FUNCTION ALWAYS RETURN A PROMISE
+AWAIT PAUSES THE EXECUTION OF ITS SURROUNDING ASYNC FUNCTION UNTIL THE PROMISE IS SETTELED
 
 */
